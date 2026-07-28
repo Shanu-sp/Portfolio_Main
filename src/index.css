@@ -64,3 +64,9 @@ body {
   background-color: rgba(16, 185, 129, 0.25);
   color: var(--primary);
 }
+
+/* Custom grid background pattern utility */
+.bg-grid-pattern {
+  background-size: 32px 32px;
+  background-image: radial-gradient(circle, var(--border-color) 1.2px, transparent 1.2px);
+}
