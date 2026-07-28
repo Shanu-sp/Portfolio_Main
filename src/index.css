@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  /* Light Mode values (Midnight Aurora theme adjusted for light mode) */
+  --primary: #059669; /* emerald-600 */
+  --secondary: #4f46e5; /* indigo-600 */
+  --accent: #0d9488; /* teal-600 */
+  --background: #f9fafb; /* gray-50 */
+  --surface: #ffffff; /* white */
+  --text-main: #1f2937; /* gray-800 */
+  --text-muted: #4b5563; /* gray-600 */
+  --border-color: #e5e7eb; /* gray-200 */
+}
+
+.dark {
+  /* Dark Mode values (Midnight Aurora recommended theme) */
+  --primary: #10b981; /* emerald-500 */
+  --secondary: #6366f1; /* indigo-500 */
+  --accent: #14b8a6; /* teal-500 */
+  --background: #0b0f19; /* dark midnight slate */
+  --surface: #151e31; /* dark surface */
+  --text-main: #f3f4f6; /* gray-100 */
+  --text-muted: #9ca3af; /* gray-400 */
+  --border-color: #1f2937; /* gray-800 */
+}
+
+@theme {
+  /* Typography configuration */
+  --font-sans: 'Inter', sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+
+  /* Custom Brand Colors linked to our theme variables */
+  --color-brand-primary: var(--primary);
+  --color-brand-secondary: var(--secondary);
+  --color-brand-accent: var(--accent);
+  --color-brand-bg: var(--background);
+  --color-brand-surface: var(--surface);
+  --color-brand-text: var(--text-main);
+  --color-brand-muted: var(--text-muted);
+  --color-brand-border: var(--border-color);
+  
+  /* Styling Tokens */
+  --radius-brand: 1rem;
+  --shadow-brand: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-brand-hover: 0 20px 25px -5px rgba(0, 0, 0, 0.15), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Global overrides using design system tokens */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+  margin: 0;
+  padding: 0;
+}
+
+/* Custom global selection color */
+::selection {
+  background-color: rgba(16, 185, 129, 0.25);
+  color: var(--primary);
+}
