@@ -1,12 +1,28 @@
+import { lazy, Suspense } from 'react'
 import { motion } from 'framer-motion'
 import { Navbar } from '@/components/Navbar'
 import { Hero } from '@/sections/Hero'
-import { About } from '@/sections/About'
-import { Skills } from '@/sections/Skills'
-import { Projects } from '@/sections/Projects'
-import { Experience } from '@/sections/Experience'
-import { Contact } from '@/sections/Contact'
 import { Footer } from '@/components/Footer'
+
+// Lazy loaded below-the-fold sections
+const About = lazy(() => import('@/sections/About'))
+const Skills = lazy(() => import('@/sections/Skills'))
+const Projects = lazy(() => import('@/sections/Projects'))
+const Experience = lazy(() => import('@/sections/Experience'))
+const Contact = lazy(() => import('@/sections/Contact'))
+
+// Skeleton screen fallback for lazy sections
+const SectionSkeleton = () => (
+  <div className="w-full min-h-[350px] py-16 md:py-24 px-6 md:px-12 max-w-7xl mx-auto flex items-center justify-center">
+    <div className="animate-pulse w-full h-[250px] bg-brand-surface border border-brand-border/60 rounded-brand opacity-60 flex flex-col justify-between p-8">
+      <div className="space-y-4">
+        <div className="h-6 bg-brand-border/50 rounded-full w-1/4" />
+        <div className="h-10 bg-brand-border/50 rounded-full w-1/2" />
+      </div>
+      <div className="h-24 bg-brand-border/30 rounded-xl w-full" />
+    </div>
+  </div>
+)
 
 function App() {
   return (
@@ -30,19 +46,29 @@ function App() {
         <Hero />
 
         {/* 2. ABOUT SECTION */}
-        <About />
+        <Suspense fallback={<SectionSkeleton />}>
+          <About />
+        </Suspense>
 
         {/* 3. SKILLS SECTION */}
-        <Skills />
+        <Suspense fallback={<SectionSkeleton />}>
+          <Skills />
+        </Suspense>
 
         {/* 4. PROJECTS SECTION */}
-        <Projects />
+        <Suspense fallback={<SectionSkeleton />}>
+          <Projects />
+        </Suspense>
 
         {/* 5. EXPERIENCE SECTION */}
-        <Experience />
+        <Suspense fallback={<SectionSkeleton />}>
+          <Experience />
+        </Suspense>
 
         {/* 6. CONTACT SECTION */}
-        <Contact />
+        <Suspense fallback={<SectionSkeleton />}>
+          <Contact />
+        </Suspense>
 
       </main>
 

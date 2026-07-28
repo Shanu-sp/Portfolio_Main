@@ -136,3 +136,5 @@ export const Skills: React.FC = () => {
     </SectionWrapper>
   )
 }
+
+export default Skills

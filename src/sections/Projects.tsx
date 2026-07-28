@@ -212,3 +212,5 @@ export const Projects: React.FC = () => {
     </SectionWrapper>
   )
 }
+
+export default Projects

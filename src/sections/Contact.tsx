@@ -341,3 +341,5 @@ export const Contact: React.FC = () => {
     </SectionWrapper>
   )
 }
+
+export default Contact

@@ -150,3 +150,5 @@ export const About: React.FC = () => {
     </SectionWrapper>
   )
 }
+
+export default About

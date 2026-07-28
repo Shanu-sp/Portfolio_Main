@@ -111,3 +111,5 @@ export const Experience: React.FC = () => {
     </SectionWrapper>
   )
 }
+
+export default Experience
