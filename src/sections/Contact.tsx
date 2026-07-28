@@ -167,7 +167,7 @@ export const Contact: React.FC = () => {
               </div>
               <div>
                 <span className="text-xs text-brand-muted font-bold uppercase tracking-wider block">Email Me</span>
-                <a href={`mailto:${profileData.email}`} className="text-white hover:text-brand-primary font-semibold transition-colors text-sm sm:text-base">
+                <a href={`mailto:${profileData.email}`} className="text-brand-text hover:text-brand-primary font-semibold transition-colors text-sm sm:text-base">
                   {profileData.email}
                 </a>
               </div>
@@ -180,7 +180,7 @@ export const Contact: React.FC = () => {
               </div>
               <div>
                 <span className="text-xs text-brand-muted font-bold uppercase tracking-wider block">Call Me</span>
-                <a href={profileData.socials.find((s) => s.platform === 'phone')?.url} className="text-white hover:text-brand-secondary font-semibold transition-colors text-sm sm:text-base">
+                <a href={profileData.socials.find((s) => s.platform === 'phone')?.url} className="text-brand-text hover:text-brand-secondary font-semibold transition-colors text-sm sm:text-base">
                   {profileData.phone}
                 </a>
               </div>
@@ -193,7 +193,7 @@ export const Contact: React.FC = () => {
               </div>
               <div>
                 <span className="text-xs text-brand-muted font-bold uppercase tracking-wider block">Location</span>
-                <span className="text-white font-semibold text-sm sm:text-base">Kochi, Kerala, India</span>
+                <span className="text-brand-text font-semibold text-sm sm:text-base">Kochi, Kerala, India</span>
               </div>
             </div>
           </div>
@@ -234,7 +234,7 @@ export const Contact: React.FC = () => {
                     name="name"
                     value={formData.name}
                     onChange={handleChange}
-                    className={`w-full bg-brand-bg border rounded-xl px-4 py-3 text-sm text-white focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 outline-none transition-all ${
+                    className={`w-full bg-brand-bg border rounded-xl px-4 py-3 text-sm text-brand-text focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 outline-none transition-all ${
                       errors.name ? 'border-red-500/80 focus:border-red-500 focus:ring-red-500/20' : 'border-brand-border/80'
                     }`}
                     placeholder="John Doe"
@@ -257,7 +257,7 @@ export const Contact: React.FC = () => {
                     name="email"
                     value={formData.email}
                     onChange={handleChange}
-                    className={`w-full bg-brand-bg border rounded-xl px-4 py-3 text-sm text-white focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 outline-none transition-all ${
+                    className={`w-full bg-brand-bg border rounded-xl px-4 py-3 text-sm text-brand-text focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 outline-none transition-all ${
                       errors.email ? 'border-red-500/80 focus:border-red-500 focus:ring-red-500/20' : 'border-brand-border/80'
                     }`}
                     placeholder="john@example.com"
@@ -281,7 +281,7 @@ export const Contact: React.FC = () => {
                   name="subject"
                   value={formData.subject}
                   onChange={handleChange}
-                  className={`w-full bg-brand-bg border rounded-xl px-4 py-3 text-sm text-white focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 outline-none transition-all ${
+                  className={`w-full bg-brand-bg border rounded-xl px-4 py-3 text-sm text-brand-text focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 outline-none transition-all ${
                     errors.subject ? 'border-red-500/80 focus:border-red-500 focus:ring-red-500/20' : 'border-brand-border/80'
                   }`}
                   placeholder="Collaborating on a project"
@@ -304,7 +304,7 @@ export const Contact: React.FC = () => {
                   rows={5}
                   value={formData.message}
                   onChange={handleChange}
-                  className={`w-full bg-brand-bg border rounded-xl px-4 py-3 text-sm text-white focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 outline-none transition-all resize-none ${
+                  className={`w-full bg-brand-bg border rounded-xl px-4 py-3 text-sm text-brand-text focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 outline-none transition-all resize-none ${
                     errors.message ? 'border-red-500/80 focus:border-red-500 focus:ring-red-500/20' : 'border-brand-border/80'
                   }`}
                   placeholder="Write your message here..."

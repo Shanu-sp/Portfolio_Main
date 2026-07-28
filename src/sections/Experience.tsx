@@ -69,7 +69,7 @@ export const Experience: React.FC = () => {
                     <div className="space-y-1">
                       <div className="flex items-center space-x-2">
                         <Briefcase className="w-5 h-5 text-brand-primary" />
-                        <h3 className="text-xl md:text-2xl font-extrabold text-white leading-tight font-heading">
+                        <h3 className="text-xl md:text-2xl font-extrabold text-brand-text leading-tight font-heading">
                           {exp.role}
                         </h3>
                       </div>

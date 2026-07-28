@@ -97,7 +97,7 @@ export const Skills: React.FC = () => {
                     <div className="p-2.5 rounded-lg bg-brand-bg border border-brand-border/50">
                       {cat.icon}
                     </div>
-                    <h3 className="text-lg font-bold text-white font-heading">
+                    <h3 className="text-lg font-bold text-brand-text font-heading">
                       {cat.title}
                     </h3>
                   </div>

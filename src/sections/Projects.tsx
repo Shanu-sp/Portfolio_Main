@@ -153,7 +153,7 @@ export const Projects: React.FC = () => {
 
                     {/* Card Content Details */}
                     <div className="p-6 md:p-8 space-y-4">
-                      <h3 className="text-2xl font-bold text-white group-hover:text-brand-primary transition-colors font-heading leading-snug">
+                      <h3 className="text-2xl font-bold text-brand-text group-hover:text-brand-primary transition-colors font-heading leading-snug">
                         {project.title}
                       </h3>
                       <p className="text-brand-muted text-sm leading-relaxed min-h-[3.75rem] font-sans">

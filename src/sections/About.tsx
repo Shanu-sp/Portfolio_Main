@@ -93,21 +93,21 @@ export const About: React.FC = () => {
             <div className="flex items-start space-x-3">
               <CheckCircle className="w-5 h-5 text-brand-primary mt-1 flex-shrink-0" />
               <div>
-                <h4 className="font-bold text-white text-sm md:text-base">Enterprise ERP Contributor</h4>
+                <h4 className="font-bold text-brand-text text-sm md:text-base">Enterprise ERP Contributor</h4>
                 <p className="text-brand-muted text-xs md:text-sm">Developed and enhanced HR, project management, and sales modules.</p>
               </div>
             </div>
             <div className="flex items-start space-x-3">
               <CheckCircle className="w-5 h-5 text-brand-primary mt-1 flex-shrink-0" />
               <div>
-                <h4 className="font-bold text-white text-sm md:text-base">Full-Stack Capability</h4>
+                <h4 className="font-bold text-brand-text text-sm md:text-base">Full-Stack Capability</h4>
                 <p className="text-brand-muted text-xs md:text-sm">Python, Django, FastAPI backend coupled with custom React JS interfaces.</p>
               </div>
             </div>
             <div className="flex items-start space-x-3">
               <CheckCircle className="w-5 h-5 text-brand-primary mt-1 flex-shrink-0" />
               <div>
-                <h4 className="font-bold text-white text-sm md:text-base">AI-Native Engineering</h4>
+                <h4 className="font-bold text-brand-text text-sm md:text-base">AI-Native Engineering</h4>
                 <p className="text-brand-muted text-xs md:text-sm">Skilled in AI-assisted debugging, requirement analysis, and rapid prototyping.</p>
               </div>
             </div>
@@ -136,7 +136,7 @@ export const About: React.FC = () => {
                 <span className="text-brand-muted text-xs uppercase font-semibold tracking-wider">
                   {stat.title}
                 </span>
-                <h3 className="text-xl md:text-2xl font-extrabold text-white">
+                <h3 className="text-xl md:text-2xl font-extrabold text-brand-text">
                   {stat.value}
                 </h3>
                 <p className="text-brand-muted text-xs font-medium">
