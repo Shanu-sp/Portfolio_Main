@@ -1,3 +1,4 @@
+import { motion } from 'framer-motion'
 import { Navbar } from '@/components/Navbar'
 import { Hero } from '@/sections/Hero'
 import { About } from '@/sections/About'
@@ -9,7 +10,12 @@ import { Footer } from '@/components/Footer'
 
 function App() {
   return (
-    <div className="min-h-screen bg-brand-bg text-brand-text transition-colors duration-300 relative overflow-hidden">
+    <motion.div
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      transition={{ duration: 0.8, ease: 'easeOut' }}
+      className="min-h-screen bg-brand-bg text-brand-text transition-colors duration-300 relative overflow-hidden"
+    >
       {/* Background Glows */}
       <div className="absolute top-[-5%] left-[-10%] w-[60%] h-[60%] bg-brand-primary/10 rounded-full blur-[140px] pointer-events-none" />
       <div className="absolute bottom-[-5%] right-[-10%] w-[60%] h-[60%] bg-brand-secondary/10 rounded-full blur-[140px] pointer-events-none" />
@@ -42,7 +48,7 @@ function App() {
 
       {/* Footer */}
       <Footer />
-    </div>
+    </motion.div>
   )
 }
 
