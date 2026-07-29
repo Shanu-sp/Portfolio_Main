@@ -102,29 +102,16 @@ export const Skills: React.FC = () => {
                     </h3>
                   </div>
 
-                  {/* Skills Progress Bars */}
-                  <div className="space-y-5">
+                  {/* Skills Tag Pills */}
+                  <div className="flex flex-wrap gap-2.5">
                     {catSkills.map((skill) => (
-                      <div key={skill.name} className="space-y-2">
-                        <div className="flex items-center justify-between text-sm">
-                          <span className="font-semibold text-brand-text/90">
-                            {skill.name}
-                          </span>
-                          <span className="text-xs text-brand-primary font-bold">
-                            {skill.proficiency}%
-                          </span>
-                        </div>
-                        {/* Progress Track */}
-                        <div className="w-full h-2 bg-brand-bg rounded-full overflow-hidden border border-brand-border/30">
-                          <motion.div
-                            initial={{ width: 0 }}
-                            whileInView={{ width: `${skill.proficiency}%` }}
-                            viewport={{ once: true }}
-                            transition={{ duration: 1.2, ease: [0.25, 1, 0.5, 1] }}
-                            className="h-full bg-gradient-to-r from-brand-primary via-brand-accent to-brand-secondary rounded-full"
-                          />
-                        </div>
-                      </div>
+                      <motion.span
+                        key={skill.name}
+                        whileHover={{ y: -2, borderColor: 'var(--primary)', scale: 1.02 }}
+                        className="px-3.5 py-1.5 rounded-lg bg-brand-bg border border-brand-border/80 text-brand-text text-sm font-medium transition-colors cursor-default select-none shadow-sm hover:shadow-brand-primary/5"
+                      >
+                        {skill.name}
+                      </motion.span>
                     ))}
                   </div>
                 </div>
