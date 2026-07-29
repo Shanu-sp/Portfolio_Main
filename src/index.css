@@ -1,33 +1,33 @@
 @import "tailwindcss";
 
 :root {
-  /* Light Mode values (Midnight Aurora theme adjusted for light mode) */
-  --primary: #059669; /* emerald-600 */
-  --secondary: #4f46e5; /* indigo-600 */
-  --accent: #0d9488; /* teal-600 */
-  --background: #f9fafb; /* gray-50 */
-  --surface: #ffffff; /* white */
-  --text-main: #1f2937; /* gray-800 */
-  --text-muted: #4b5563; /* gray-600 */
-  --border-color: #e5e7eb; /* gray-200 */
+  /* Light Mode values - Warm Cream & Amber Bronze */
+  --primary: #d97706; /* amber-600 */
+  --secondary: #b45309; /* amber-700 */
+  --accent: #f59e0b; /* amber-500 */
+  --background: #faf9f6; /* warm cream background */
+  --surface: #ffffff; /* pure white surface */
+  --text-main: #1c1a18; /* dark charcoal */
+  --text-muted: #57534e; /* warm grey */
+  --border-color: #e7e5e4; /* stone-200 */
 }
 
 .dark {
-  /* Dark Mode values (Midnight Aurora recommended theme) */
-  --primary: #10b981; /* emerald-500 */
-  --secondary: #6366f1; /* indigo-500 */
-  --accent: #14b8a6; /* teal-500 */
-  --background: #0b0f19; /* dark midnight slate */
-  --surface: #151e31; /* dark surface */
-  --text-main: #f3f4f6; /* gray-100 */
-  --text-muted: #9ca3af; /* gray-400 */
-  --border-color: #1f2937; /* gray-800 */
+  /* Dark Mode values - Deep Obsidian & Golden Bronze */
+  --primary: #f59e0b; /* amber-500 */
+  --secondary: #d97706; /* amber-600 */
+  --accent: #fbbf24; /* amber-400 */
+  --background: #0c0b0a; /* warm dark charcoal */
+  --surface: #141312; /* dark bronze card */
+  --text-main: #fcfaf7; /* warm cream text */
+  --text-muted: #a8a29e; /* warm taupe */
+  --border-color: #242220; /* dark border */
 }
 
 @theme {
   /* Typography configuration */
-  --font-sans: 'Inter', sans-serif;
-  --font-heading: 'Outfit', sans-serif;
+  --font-sans: 'DM Sans', sans-serif;
+  --font-heading: 'Space Grotesk', sans-serif;
 
   /* Custom Brand Colors linked to our theme variables */
   --color-brand-primary: var(--primary);
