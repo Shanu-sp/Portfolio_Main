@@ -2,6 +2,7 @@ import React from 'react'
 import { motion } from 'framer-motion'
 import { Calendar, MapPin, Briefcase } from 'lucide-react'
 import { SectionWrapper } from '@/components/SectionWrapper'
+import { GlowCard } from '@/components/GlowCard'
 import { experienceData } from '@/data/portfolioData'
 
 export const Experience: React.FC = () => {
@@ -62,8 +63,8 @@ export const Experience: React.FC = () => {
                   <span className="relative inline-flex rounded-full h-3.5 w-3.5 bg-brand-primary border-4 border-brand-bg"></span>
                 </span>
 
-                {/* Job Card */}
-                <div className="p-6 md:p-8 rounded-brand bg-brand-surface border border-brand-border shadow-brand hover:shadow-brand-hover hover:border-brand-primary/30 transition-all duration-300 space-y-4">
+                {/* Job Card wrapped in GlowCard */}
+                <GlowCard className="p-6 md:p-8 space-y-4 h-full">
                   {/* Job Header */}
                   <div className="flex flex-col md:flex-row md:items-center justify-between gap-2 md:gap-4 pb-4 border-b border-brand-border/60">
                     <div className="space-y-1">
@@ -102,7 +103,7 @@ export const Experience: React.FC = () => {
                       </li>
                     ))}
                   </ul>
-                </div>
+                </GlowCard>
               </motion.div>
             ))}
           </div>
@@ -112,4 +113,4 @@ export const Experience: React.FC = () => {
   )
 }
 
-export default Experience
+export default Experience;

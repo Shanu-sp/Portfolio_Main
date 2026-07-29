@@ -2,6 +2,7 @@ import React from 'react'
 import { motion } from 'framer-motion'
 import { Briefcase, Layers, Terminal, Award, CheckCircle } from 'lucide-react'
 import { SectionWrapper } from '@/components/SectionWrapper'
+import { GlowCard } from '@/components/GlowCard'
 import { profileData } from '@/data/portfolioData'
 
 export const About: React.FC = () => {
@@ -126,23 +127,25 @@ export const About: React.FC = () => {
             <motion.div
               key={index}
               variants={statCardVariants}
-              whileHover={{ y: -5, borderColor: 'var(--primary)' }}
-              className="p-6 rounded-brand bg-brand-surface border border-brand-border shadow-brand hover:shadow-brand-hover transition-all duration-300 flex flex-col justify-between space-y-4"
+              whileHover={{ y: -5 }}
+              className="transition-all duration-300 h-full"
             >
-              <div className="p-3 w-fit rounded-xl bg-brand-bg border border-brand-border/60">
-                {stat.icon}
-              </div>
-              <div className="space-y-1">
-                <span className="text-brand-muted text-xs uppercase font-semibold tracking-wider">
-                  {stat.title}
-                </span>
-                <h3 className="text-xl md:text-2xl font-extrabold text-brand-text">
-                  {stat.value}
-                </h3>
-                <p className="text-brand-muted text-xs font-medium">
-                  {stat.desc}
-                </p>
-              </div>
+              <GlowCard className="p-6 flex flex-col justify-between space-y-4 h-full">
+                <div className="p-3 w-fit rounded-xl bg-brand-bg border border-brand-border/60">
+                  {stat.icon}
+                </div>
+                <div className="space-y-1">
+                  <span className="text-brand-muted text-xs uppercase font-semibold tracking-wider">
+                    {stat.title}
+                  </span>
+                  <h3 className="text-xl md:text-2xl font-extrabold text-brand-text">
+                    {stat.value}
+                  </h3>
+                  <p className="text-brand-muted text-xs font-medium">
+                    {stat.desc}
+                  </p>
+                </div>
+              </GlowCard>
             </motion.div>
           ))}
         </motion.div>

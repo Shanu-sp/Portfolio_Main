@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { Mail, MapPin, Phone, Send, CheckCircle, AlertCircle } from 'lucide-react'
 import { FaGithub, FaLinkedin } from 'react-icons/fa'
 import { SectionWrapper } from '@/components/SectionWrapper'
+import { GlowCard } from '@/components/GlowCard'
 import { profileData } from '@/data/portfolioData'
 
 interface FormData {
@@ -160,8 +161,8 @@ export const Contact: React.FC = () => {
 
           {/* Cards Stack */}
           <div className="space-y-4 pt-4">
-            {/* Email Card */}
-            <div className="flex items-center space-x-4 p-4 rounded-xl bg-brand-surface border border-brand-border shadow-sm">
+            {/* Email Card wrapped in GlowCard */}
+            <GlowCard className="p-4 flex items-center space-x-4">
               <div className="p-3 rounded-lg bg-brand-primary/10 border border-brand-primary/20 text-brand-primary">
                 <Mail className="w-5 h-5" />
               </div>
@@ -171,10 +172,10 @@ export const Contact: React.FC = () => {
                   {profileData.email}
                 </a>
               </div>
-            </div>
+            </GlowCard>
 
-            {/* Phone Card */}
-            <div className="flex items-center space-x-4 p-4 rounded-xl bg-brand-surface border border-brand-border shadow-sm">
+            {/* Phone Card wrapped in GlowCard */}
+            <GlowCard className="p-4 flex items-center space-x-4">
               <div className="p-3 rounded-lg bg-brand-secondary/10 border border-brand-secondary/20 text-brand-secondary">
                 <Phone className="w-5 h-5" />
               </div>
@@ -184,10 +185,10 @@ export const Contact: React.FC = () => {
                   {profileData.phone}
                 </a>
               </div>
-            </div>
+            </GlowCard>
 
-            {/* Location Card */}
-            <div className="flex items-center space-x-4 p-4 rounded-xl bg-brand-surface border border-brand-border shadow-sm">
+            {/* Location Card wrapped in GlowCard */}
+            <GlowCard className="p-4 flex items-center space-x-4">
               <div className="p-3 rounded-lg bg-brand-accent/10 border border-brand-accent/20 text-brand-accent">
                 <MapPin className="w-5 h-5" />
               </div>
@@ -195,7 +196,7 @@ export const Contact: React.FC = () => {
                 <span className="text-xs text-brand-muted font-bold uppercase tracking-wider block">Location</span>
                 <span className="text-brand-text font-semibold text-sm sm:text-base">Kochi, Kerala, India</span>
               </div>
-            </div>
+            </GlowCard>
           </div>
 
           {/* Social Links Row */}
@@ -218,8 +219,8 @@ export const Contact: React.FC = () => {
         </div>
 
         {/* Right Column: Contact Form */}
-        <div className="lg:col-span-7">
-          <div className="p-6 md:p-8 rounded-brand bg-brand-surface border border-brand-border shadow-brand">
+        <div className="lg:col-span-7 w-full h-full">
+          <GlowCard className="p-6 md:p-8 h-full">
             <form onSubmit={handleSubmit} className="space-y-5">
               {/* Row: Name and Email */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
@@ -335,11 +336,11 @@ export const Contact: React.FC = () => {
                 )}
               </button>
             </form>
-          </div>
+          </GlowCard>
         </div>
       </div>
     </SectionWrapper>
   )
 }
 
-export default Contact
+export default Contact;
