@@ -2,16 +2,24 @@
 
 :root {
   /* =========================================================================
-     ACTIVE PALETTE: Minimalistic Black & White (with Amber Glow Accent)
+     ACTIVE PALETTE: Pure Grayscale Monochrome (High-Contrast White & Black)
      ========================================================================= */
-  --primary: #d97706; /* Golden Amber - primary accent */
-  --secondary: #b45309; /* Darker Amber - secondary accent */
-  --accent: #fbbf24; /* Glowing Amber - accent */
-  --background: #ffffff; /* Pure white background */
-  --surface: #f5f5f5; /* Off-white surface card */
-  --text-main: #000000; /* Pitch black text */
-  --text-muted: #525252; /* Charcoal grey muted text */
+  --primary: #000000; /* Pure Black - primary accent */
+  --secondary: #171717; /* Dark Neutral - secondary accent */
+  --accent: #404040; /* Gray - accent */
+  --background: #ffffff; /* Pure White background */
+  --surface: #fafafa; /* Off-White surface card */
+  --text-main: #000000; /* Pitch Black text */
+  --text-muted: #525252; /* Neutral Gray muted text */
   --border-color: #e5e5e5; /* Light border gray */
+  --spotlight-rgb: 0, 0, 0; /* Black spotlight for light mode */
+
+  /* -------------------------------------------------------------------------
+     PALETTE REFERENCE 3: Minimalistic Amber Glow (Commented)
+     --primary: #d97706; --secondary: #b45309; --accent: #fbbf24;
+     --background: #ffffff; --surface: #f5f5f5; --text-main: #000000;
+     --text-muted: #525252; --border-color: #e5e5e5; --spotlight-rgb: 217, 119, 6;
+     ------------------------------------------------------------------------- */
 
   /* -------------------------------------------------------------------------
      PALETTE REFERENCE 2: Amber Tech-Studio (Golden Bronze)
@@ -30,16 +38,24 @@
 
 .dark {
   /* =========================================================================
-     ACTIVE PALETTE: Minimalistic Black & White (with Amber Glow Accent)
+     ACTIVE PALETTE: Pure Grayscale Monochrome (High-Contrast White & Black)
      ========================================================================= */
-  --primary: #fbbf24; /* Glowing Amber - primary accent */
-  --secondary: #d97706; /* Darker Amber - secondary accent */
-  --accent: #f59e0b; /* Amber - accent */
-  --background: #000000; /* Pitch black background */
-  --surface: #0a0a0a; /* Matte charcoal surface card */
-  --text-main: #ffffff; /* Crisp white text */
-  --text-muted: #a3a3a3; /* Silver grey muted text */
+  --primary: #ffffff; /* Pure White - primary accent */
+  --secondary: #e5e5e5; /* Light Neutral - secondary accent */
+  --accent: #a3a3a3; /* Light Gray - accent */
+  --background: #000000; /* Pure Black background */
+  --surface: #0a0a0a; /* Matte Charcoal surface card */
+  --text-main: #ffffff; /* Crisp White text */
+  --text-muted: #a3a3a3; /* Neutral Gray muted text */
   --border-color: #1a1a1a; /* Dark border gray */
+  --spotlight-rgb: 255, 255, 255; /* White spotlight for dark mode */
+
+  /* -------------------------------------------------------------------------
+     PALETTE REFERENCE 3: Minimalistic Amber Glow (Commented)
+     --primary: #fbbf24; --secondary: #d97706; --accent: #f59e0b;
+     --background: #000000; --surface: #0a0a0a; --text-main: #ffffff;
+     --text-muted: #a3a3a3; --border-color: #1a1a1a; --spotlight-rgb: 217, 119, 6;
+     ------------------------------------------------------------------------- */
 
   /* -------------------------------------------------------------------------
      PALETTE REFERENCE 2: Amber Tech-Studio (Golden Bronze)

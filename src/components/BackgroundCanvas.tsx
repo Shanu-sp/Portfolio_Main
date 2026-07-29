@@ -20,7 +20,7 @@ export const BackgroundCanvas: React.FC = () => {
   }, [mouseX, mouseY])
 
   // Custom inline radial spotlight template that binds dynamically to our spring position
-  const backgroundSpotlight = useMotionTemplate`radial-gradient(550px circle at ${springX}px ${springY}px, rgba(217, 119, 6, 0.08), transparent 70%)`
+  const backgroundSpotlight = useMotionTemplate`radial-gradient(550px circle at ${springX}px ${springY}px, rgba(var(--spotlight-rgb), 0.08), transparent 70%)`
 
   return (
     <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden bg-brand-bg transition-colors duration-300">

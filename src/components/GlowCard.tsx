@@ -21,7 +21,7 @@ export const GlowCard: React.FC<GlowCardProps> = ({ children, className = '' }) 
   }
 
   // Spotlight background radial template
-  const backgroundSpotlight = useMotionTemplate`radial-gradient(350px circle at ${mouseX}px ${mouseY}px, rgba(217, 119, 6, 0.08), transparent 80%)`
+  const backgroundSpotlight = useMotionTemplate`radial-gradient(350px circle at ${mouseX}px ${mouseY}px, rgba(var(--spotlight-rgb), 0.08), transparent 80%)`
   
   // Spotlight border mask template for Webkit compatibility
   const borderSpotlightMask = useMotionTemplate`radial-gradient(150px circle at ${mouseX}px ${mouseY}px, black, transparent)`
