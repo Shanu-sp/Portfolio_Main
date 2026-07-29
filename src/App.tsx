@@ -1,7 +1,6 @@
 import { lazy, Suspense } from 'react'
 import { motion } from 'framer-motion'
 import { Navbar } from '@/components/Navbar'
-import { BackgroundCanvas } from '@/components/BackgroundCanvas'
 import { Hero } from '@/sections/Hero'
 import { Footer } from '@/components/Footer'
 
@@ -33,39 +32,40 @@ function App() {
       transition={{ duration: 0.8, ease: 'easeOut' }}
       className="min-h-screen bg-brand-bg text-brand-text transition-colors duration-300 relative overflow-hidden"
     >
-      {/* 1. Global Interactive Spotlight Grid Canvas */}
-      <BackgroundCanvas />
+      {/* Background Glows */}
+      <div className="absolute top-[-5%] left-[-10%] w-[60%] h-[60%] bg-brand-primary/10 rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute bottom-[-5%] right-[-10%] w-[60%] h-[60%] bg-brand-secondary/10 rounded-full blur-[140px] pointer-events-none" />
 
-      {/* 2. Sticky Navigation */}
+      {/* Sticky Navigation */}
       <Navbar />
 
-      {/* 3. Main Content Sections */}
+      {/* Main Content Sections */}
       <main className="relative z-10">
         
-        {/* HERO SECTION */}
+        {/* 1. HERO SECTION */}
         <Hero />
 
-        {/* ABOUT SECTION */}
+        {/* 2. ABOUT SECTION */}
         <Suspense fallback={<SectionSkeleton />}>
           <About />
         </Suspense>
 
-        {/* SKILLS SECTION */}
+        {/* 3. SKILLS SECTION */}
         <Suspense fallback={<SectionSkeleton />}>
           <Skills />
         </Suspense>
 
-        {/* PROJECTS SECTION */}
+        {/* 4. PROJECTS SECTION */}
         <Suspense fallback={<SectionSkeleton />}>
           <Projects />
         </Suspense>
 
-        {/* EXPERIENCE SECTION */}
+        {/* 5. EXPERIENCE SECTION */}
         <Suspense fallback={<SectionSkeleton />}>
           <Experience />
         </Suspense>
 
-        {/* CONTACT SECTION */}
+        {/* 6. CONTACT SECTION */}
         <Suspense fallback={<SectionSkeleton />}>
           <Contact />
         </Suspense>
@@ -78,4 +78,4 @@ function App() {
   )
 }
 
-export default App;
+export default App

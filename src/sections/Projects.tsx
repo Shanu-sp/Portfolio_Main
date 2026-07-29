@@ -3,7 +3,6 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { ShoppingBag, Laptop, Activity, Wind, ExternalLink } from 'lucide-react'
 import { FaGithub, FaInstagram } from 'react-icons/fa'
 import { SectionWrapper } from '@/components/SectionWrapper'
-import { GlowCard } from '@/components/GlowCard'
 import { projectsData } from '@/data/portfolioData'
 
 export const Projects: React.FC = () => {
@@ -129,84 +128,82 @@ export const Projects: React.FC = () => {
             {filteredProjects.map((project) => {
               const design = getProjectDesign(project.id)
               return (
-                <motion.div
+                <motion.article
                   key={project.id}
                   layout
                   variants={cardVariants}
                   whileHover="hover"
                   exit={{ opacity: 0, scale: 0.9, transition: { duration: 0.2 } }}
-                  className="transition-all duration-300 h-full"
+                  className="group rounded-brand bg-brand-surface border border-brand-border hover:border-brand-primary/40 shadow-brand hover:shadow-brand-hover overflow-hidden flex flex-col justify-between transition-colors duration-300"
                 >
-                  <GlowCard className="overflow-hidden flex flex-col justify-between h-full">
-                    <div>
-                      {/* Visual Card Banner Header */}
-                      <div className="relative h-48 w-full overflow-hidden bg-slate-950 border-b border-brand-border/60">
-                        <div className="absolute inset-0 bg-grid-pattern opacity-[0.2] pointer-events-none" />
-                        {/* Gradient Backdrop Glow */}
-                        <motion.div
-                          variants={imageHoverVariants}
-                          className={`absolute inset-0 bg-gradient-to-br ${design.gradient} opacity-85 transition-opacity group-hover:opacity-95 flex items-center justify-center`}
-                        >
-                          <div className="p-5 rounded-full bg-slate-950/20 backdrop-blur-sm border border-white/10 shadow-lg">
-                            {design.icon}
-                          </div>
-                        </motion.div>
-                      </div>
-
-                      {/* Card Content Details */}
-                      <div className="p-6 md:p-8 space-y-4">
-                        <h3 className="text-2xl font-bold text-brand-text group-hover:text-brand-primary transition-colors font-heading leading-snug">
-                          {project.title}
-                        </h3>
-                        <p className="text-brand-muted text-sm leading-relaxed min-h-[3.75rem] font-sans">
-                          {project.description}
-                        </p>
-
-                        {/* Tech Stack Pills */}
-                        <div className="flex flex-wrap gap-2 pt-2">
-                          {project.techStack.map((tech) => (
-                            <span
-                              key={tech}
-                              className="px-2.5 py-1 rounded-md bg-brand-bg border border-brand-border/65 text-brand-primary text-xs font-semibold uppercase tracking-wider"
-                            >
-                              {tech}
-                            </span>
-                          ))}
+                  <div>
+                    {/* Visual Card Banner Header */}
+                    <div className="relative h-48 w-full overflow-hidden bg-slate-950 border-b border-brand-border/60">
+                      <div className="absolute inset-0 bg-grid-pattern opacity-[0.2] pointer-events-none" />
+                      {/* Gradient Backdrop Glow */}
+                      <motion.div
+                        variants={imageHoverVariants}
+                        className={`absolute inset-0 bg-gradient-to-br ${design.gradient} opacity-85 transition-opacity group-hover:opacity-95 flex items-center justify-center`}
+                      >
+                        <div className="p-5 rounded-full bg-slate-950/20 backdrop-blur-sm border border-white/10 shadow-lg">
+                          {design.icon}
                         </div>
-                      </div>
+                      </motion.div>
                     </div>
 
-                    {/* Card Actions Footer Links */}
-                    <div className="px-6 md:px-8 pb-6 md:pb-8 pt-4 flex items-center gap-4">
-                      {project.githubUrl && (
-                        <motion.a
-                          href={project.githubUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          whileHover={{ y: -2 }}
-                          whileTap={{ scale: 0.95 }}
-                          className="inline-flex items-center space-x-2 text-sm text-brand-text hover:text-brand-primary transition-colors bg-brand-bg hover:bg-brand-border/20 border border-brand-border/60 px-4 py-2 rounded-lg cursor-pointer font-semibold shadow-sm"
-                        >
-                          <FaGithub className="w-4 h-4" />
-                          <span>Source Code</span>
-                        </motion.a>
-                      )}
-                      {project.liveUrl && (
-                        <motion.a
-                          href={project.liveUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          whileHover={{ y: -2 }}
-                          whileTap={{ scale: 0.95 }}
-                          className="inline-flex items-center space-x-2 text-sm text-white bg-brand-primary hover:bg-brand-primary/95 hover:shadow-lg hover:shadow-brand-primary/20 transition-all px-4 py-2 rounded-lg cursor-pointer font-semibold"
-                        >
-                          <span>Live Demo</span>
-                          <ExternalLink className="w-4 h-4" />
-                        </motion.a>
-                      )}
+                    {/* Card Content Details */}
+                    <div className="p-6 md:p-8 space-y-4">
+                      <h3 className="text-2xl font-bold text-brand-text group-hover:text-brand-primary transition-colors font-heading leading-snug">
+                        {project.title}
+                      </h3>
+                      <p className="text-brand-muted text-sm leading-relaxed min-h-[3.75rem] font-sans">
+                        {project.description}
+                      </p>
+
+                      {/* Tech Stack Pills */}
+                      <div className="flex flex-wrap gap-2 pt-2">
+                        {project.techStack.map((tech) => (
+                          <span
+                            key={tech}
+                            className="px-2.5 py-1 rounded-md bg-brand-bg border border-brand-border/65 text-brand-primary text-xs font-semibold uppercase tracking-wider"
+                          >
+                            {tech}
+                          </span>
+                        ))}
+                      </div>
                     </div>
-                  </GlowCard>
-                </motion.div>
+                  </div>
+
+                  {/* Card Actions Footer Links */}
+                  <div className="px-6 md:px-8 pb-6 md:pb-8 pt-4 flex items-center gap-4">
+                    {project.githubUrl && (
+                      <motion.a
+                        href={project.githubUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        whileHover={{ y: -2 }}
+                        whileTap={{ scale: 0.95 }}
+                        className="inline-flex items-center space-x-2 text-sm text-brand-text hover:text-brand-primary transition-colors bg-brand-bg hover:bg-brand-border/20 border border-brand-border/60 px-4 py-2 rounded-lg cursor-pointer font-semibold shadow-sm"
+                      >
+                        <FaGithub className="w-4 h-4" />
+                        <span>Source Code</span>
+                      </motion.a>
+                    )}
+                    {project.liveUrl && (
+                      <motion.a
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        whileHover={{ y: -2 }}
+                        whileTap={{ scale: 0.95 }}
+                        className="inline-flex items-center space-x-2 text-sm text-white bg-brand-primary hover:bg-brand-primary/95 hover:shadow-lg hover:shadow-brand-primary/20 transition-all px-4 py-2 rounded-lg cursor-pointer font-semibold"
+                      >
+                        <span>Live Demo</span>
+                        <ExternalLink className="w-4 h-4" />
+                      </motion.a>
+                    )}
+                  </div>
+                </motion.article>
               )
             })}
           </AnimatePresence>
@@ -216,4 +213,4 @@ export const Projects: React.FC = () => {
   )
 }
 
-export default Projects;
+export default Projects

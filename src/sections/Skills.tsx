@@ -2,7 +2,6 @@ import React from 'react'
 import { motion } from 'framer-motion'
 import { Code, Laptop, Server, Database, Wrench } from 'lucide-react'
 import { SectionWrapper } from '@/components/SectionWrapper'
-import { GlowCard } from '@/components/GlowCard'
 import { skillsData } from '@/data/portfolioData'
 
 export const Skills: React.FC = () => {
@@ -89,35 +88,33 @@ export const Skills: React.FC = () => {
               <motion.div
                 key={cat.key}
                 variants={cardVariants}
-                whileHover={{ y: -4 }}
-                className="transition-all duration-300 h-full"
+                whileHover={{ y: -4, borderColor: 'var(--primary)' }}
+                className="p-6 rounded-brand bg-brand-surface border border-brand-border shadow-brand hover:shadow-brand-hover transition-all duration-300 flex flex-col justify-between"
               >
-                <GlowCard className="p-6 flex flex-col justify-between h-full">
-                  <div>
-                    {/* Category Header */}
-                    <div className="flex items-center space-x-3 pb-6 border-b border-brand-border/60 mb-6">
-                      <div className="p-2.5 rounded-lg bg-brand-bg border border-brand-border/50">
-                        {cat.icon}
-                      </div>
-                      <h3 className="text-lg font-bold text-brand-text font-heading">
-                        {cat.title}
-                      </h3>
+                <div>
+                  {/* Category Header */}
+                  <div className="flex items-center space-x-3 pb-6 border-b border-brand-border/60 mb-6">
+                    <div className="p-2.5 rounded-lg bg-brand-bg border border-brand-border/50">
+                      {cat.icon}
                     </div>
-
-                    {/* Skills Tag Pills */}
-                    <div className="flex flex-wrap gap-2.5">
-                      {catSkills.map((skill) => (
-                        <motion.span
-                          key={skill.name}
-                          whileHover={{ y: -2, borderColor: 'var(--primary)', scale: 1.02 }}
-                          className="px-3.5 py-1.5 rounded-lg bg-brand-bg border border-brand-border/80 text-brand-text text-sm font-medium transition-colors cursor-default select-none shadow-sm hover:shadow-brand-primary/5"
-                        >
-                          {skill.name}
-                        </motion.span>
-                      ))}
-                    </div>
+                    <h3 className="text-lg font-bold text-brand-text font-heading">
+                      {cat.title}
+                    </h3>
                   </div>
-                </GlowCard>
+
+                  {/* Skills Tag Pills */}
+                  <div className="flex flex-wrap gap-2.5">
+                    {catSkills.map((skill) => (
+                      <motion.span
+                        key={skill.name}
+                        whileHover={{ y: -2, borderColor: 'var(--primary)', scale: 1.02 }}
+                        className="px-3.5 py-1.5 rounded-lg bg-brand-bg border border-brand-border/80 text-brand-text text-sm font-medium transition-colors cursor-default select-none shadow-sm hover:shadow-brand-primary/5"
+                      >
+                        {skill.name}
+                      </motion.span>
+                    ))}
+                  </div>
+                </div>
               </motion.div>
             )
           })}
@@ -127,4 +124,4 @@ export const Skills: React.FC = () => {
   )
 }
 
-export default Skills;
+export default Skills

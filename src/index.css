@@ -1,75 +1,27 @@
 @import "tailwindcss";
 
 :root {
-  /* =========================================================================
-     ACTIVE PALETTE: Pure Grayscale Monochrome (High-Contrast White & Black)
-     ========================================================================= */
-  --primary: #000000; /* Pure Black - primary accent */
-  --secondary: #171717; /* Dark Neutral - secondary accent */
-  --accent: #404040; /* Gray - accent */
-  --background: #ffffff; /* Pure White background */
-  --surface: #fafafa; /* Off-White surface card */
-  --text-main: #000000; /* Pitch Black text */
-  --text-muted: #525252; /* Neutral Gray muted text */
-  --border-color: #e5e5e5; /* Light border gray */
-  --spotlight-rgb: 0, 0, 0; /* Black spotlight for light mode */
-
-  /* -------------------------------------------------------------------------
-     PALETTE REFERENCE 3: Minimalistic Amber Glow (Commented)
-     --primary: #d97706; --secondary: #b45309; --accent: #fbbf24;
-     --background: #ffffff; --surface: #f5f5f5; --text-main: #000000;
-     --text-muted: #525252; --border-color: #e5e5e5; --spotlight-rgb: 217, 119, 6;
-     ------------------------------------------------------------------------- */
-
-  /* -------------------------------------------------------------------------
-     PALETTE REFERENCE 2: Amber Tech-Studio (Golden Bronze)
-     --primary: #d97706; --secondary: #b45309; --accent: #f59e0b;
-     --background: #faf9f6; --surface: #ffffff; --text-main: #1c1a18;
-     --text-muted: #57534e; --border-color: #e7e5e4;
-     ------------------------------------------------------------------------- */
-
-  /* -------------------------------------------------------------------------
-     PALETTE REFERENCE 1: Emerald Green (Original Theme)
-     --primary: #059669; --secondary: #4f46e5; --accent: #0d9488;
-     --background: #f9fafb; --surface: #ffffff; --text-main: #1f2937;
-     --text-muted: #4b5563; --border-color: #e5e7eb;
-     ------------------------------------------------------------------------- */
+  /* Light Mode values - Warm Cream & Amber Bronze */
+  --primary: #d97706; /* amber-600 */
+  --secondary: #b45309; /* amber-700 */
+  --accent: #f59e0b; /* amber-500 */
+  --background: #faf9f6; /* warm cream background */
+  --surface: #ffffff; /* pure white surface */
+  --text-main: #1c1a18; /* dark charcoal */
+  --text-muted: #57534e; /* warm grey */
+  --border-color: #e7e5e4; /* stone-200 */
 }
 
 .dark {
-  /* =========================================================================
-     ACTIVE PALETTE: Pure Grayscale Monochrome (High-Contrast White & Black)
-     ========================================================================= */
-  --primary: #ffffff; /* Pure White - primary accent */
-  --secondary: #e5e5e5; /* Light Neutral - secondary accent */
-  --accent: #a3a3a3; /* Light Gray - accent */
-  --background: #000000; /* Pure Black background */
-  --surface: #0a0a0a; /* Matte Charcoal surface card */
-  --text-main: #ffffff; /* Crisp White text */
-  --text-muted: #a3a3a3; /* Neutral Gray muted text */
-  --border-color: #1a1a1a; /* Dark border gray */
-  --spotlight-rgb: 255, 255, 255; /* White spotlight for dark mode */
-
-  /* -------------------------------------------------------------------------
-     PALETTE REFERENCE 3: Minimalistic Amber Glow (Commented)
-     --primary: #fbbf24; --secondary: #d97706; --accent: #f59e0b;
-     --background: #000000; --surface: #0a0a0a; --text-main: #ffffff;
-     --text-muted: #a3a3a3; --border-color: #1a1a1a; --spotlight-rgb: 217, 119, 6;
-     ------------------------------------------------------------------------- */
-
-  /* -------------------------------------------------------------------------
-     PALETTE REFERENCE 2: Amber Tech-Studio (Golden Bronze)
-     --primary: #f59e0b; --secondary: #d97706; --accent: #fbbf24;
-     --background: #0c0b0a; --surface: #141312; --text-main: #fcfaf7;
-     --text-muted: #a8a29e; --border-color: #242220;
-     ------------------------------------------------------------------------- */
-
-  /* -------------------------------------------------------------------------
-     PALETTE REFERENCE 1: Emerald Green (Original Theme)
-     --primary: #10b981; --secondary: #6366f1; --accent: #14b8a6;
-     --background: #0b0f19; --surface: #151e31; --text-main: #f3f4f6;
-     --text-muted: #9ca3af; --border-color: #1f2937;
-     ------------------------------------------------------------------------- */
+  /* Dark Mode values - Deep Obsidian & Golden Bronze */
+  --primary: #f59e0b; /* amber-500 */
+  --secondary: #d97706; /* amber-600 */
+  --accent: #fbbf24; /* amber-400 */
+  --background: #0c0b0a; /* warm dark charcoal */
+  --surface: #141312; /* dark bronze card */
+  --text-main: #fcfaf7; /* warm cream text */
+  --text-muted: #a8a29e; /* warm taupe */
+  --border-color: #242220; /* dark border */
 }
 
 @theme {
